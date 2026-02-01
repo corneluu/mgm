@@ -1,0 +1,78 @@
+.about-section {
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+.about-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    font-size: 1.15rem;
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+.info-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 1.5rem;
+    border: 3px double var(--color-primary);
+    border-radius: 4px;
+    /* Paper corners */
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 4px 4px 0px rgba(30, 86, 49, 0.2);
+}
+
+.icon {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.info-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    font-family: var(--font-subheading);
+    text-transform: uppercase;
+    color: var(--color-primary);
+}
+
+.link-highlight {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: var(--color-text);
+    font-weight: 700;
+    border-bottom: 2px dashed var(--color-primary);
+}
+
+.link-highlight:hover {
+    color: var(--color-primary);
+    border-bottom-style: solid;
+}
+
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}

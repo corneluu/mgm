@@ -1,0 +1,103 @@
+.menu-section {
+    background-color: transparent;
+}
+
+.section-title {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.5);
+    border-bottom: 2px solid var(--color-primary);
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    width: 100%;
+    /* Full width header like typical menu */
+}
+
+.menu-newspaper-layout {
+    column-count: 2;
+    column-gap: 4rem;
+    column-rule: 1px solid rgba(30, 86, 49, 0.3);
+}
+
+.menu-category-block {
+    break-inside: avoid;
+    margin-bottom: 3rem;
+}
+
+.category-header {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: #c41e3a;
+    /* Reddish from image headers like 'PIZZA', 'PANINI' often are red or green. Image shows RED headers actually (PIZZA, PANINI are red in some, or bold black). Wait, user said "Gazeta MGM Bastion" image has Green logo, but inside headers like "Racoritoare" in image 2 are RED. "PIZZA" in image 1 is RED/Black? It looks Black or Dark Green in image 1, but "RACORITOARE" is RED in image 2. Let's go with Red for headers to match the pop. */
+    color: #D32F2F;
+    /* Deep Red */
+    border-bottom: 2px solid var(--color-primary);
+    margin-bottom: 1rem;
+    padding-bottom: 0.2rem;
+    display: inline-block;
+    width: 100%;
+}
+
+.category-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.menu-item-row {
+    margin-bottom: 0.5rem;
+}
+
+.item-main-line {
+    display: flex;
+    align-items: baseline;
+    font-family: var(--font-subheading);
+    font-weight: 700;
+    color: var(--color-text);
+    font-size: 1.1rem;
+}
+
+.item-name {
+    flex-shrink: 0;
+    text-transform: uppercase;
+    color: #000;
+}
+
+.item-weight {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--color-text-muted);
+    margin-left: 0.5rem;
+}
+
+.item-dots {
+    flex-grow: 1;
+    border-bottom: 2px dotted var(--color-text-muted);
+    margin: 0 0.5rem;
+    opacity: 0.5;
+    position: relative;
+    top: -4px;
+}
+
+.item-price {
+    flex-shrink: 0;
+    font-weight: 900;
+    color: var(--color-text);
+}
+
+.item-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #333;
+    margin-top: 0.2rem;
+    line-height: 1.3;
+}
+
+@media (max-width: 900px) {
+    .menu-newspaper-layout {
+        column-count: 1;
+    }
+}

@@ -1,0 +1,113 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 1.5rem 0;
+    transition: all 0.3s ease;
+    background: transparent;
+    border-bottom: 2px solid transparent;
+}
+
+.header.scrolled {
+    background-color: var(--color-bg);
+    background-image: url('../assets/parchment.png');
+    background-repeat: repeat;
+    box-shadow: var(--shadow-md);
+    padding: 0.5rem 0;
+    border-bottom: 3px double var(--color-primary);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin: 0;
+    text-transform: uppercase;
+    font-family: var(--font-heading);
+}
+
+.logo .highlight {
+    color: var(--color-text);
+    /* Bastion in black */
+}
+
+.desktop-nav a {
+    margin-left: 2rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    position: relative;
+    text-transform: uppercase;
+    font-family: var(--font-subheading);
+    color: var(--color-primary);
+}
+
+.desktop-nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--color-primary);
+    transition: width 0.3s;
+}
+
+.desktop-nav a:hover::after {
+    width: 100%;
+}
+
+.btn-small {
+    padding: 0.5rem 1rem;
+    background-color: transparent !important;
+    border: 2px solid var(--color-primary);
+    border-radius: 4px;
+    color: var(--color-primary) !important;
+}
+
+.btn-small:hover {
+    background-color: var(--color-primary) !important;
+    color: #E8DCC0 !important;
+}
+
+.btn-small::after {
+    display: none;
+}
+
+.mobile-toggle {
+    display: none;
+    background: none;
+    color: var(--color-primary);
+}
+
+.mobile-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-bg);
+    background-image: url('../assets/parchment.png');
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: var(--shadow-md);
+    border-bottom: 3px double var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+}
